@@ -10,6 +10,7 @@
           <set>
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/kafka-basics" />
+            <option value="$PROJECT_DIR$/llm_engineering" />
             <option value="$PROJECT_DIR$/machinecoding_firstclubmembership" />
             <option value="$PROJECT_DIR$/machinecoding_foodorderingsystem" />
             <option value="$PROJECT_DIR$/machinecoding_leaderboard" />

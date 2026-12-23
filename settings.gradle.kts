@@ -1,4 +1,4 @@
-rootProject.name = "SampleProject"
+rootProject.name = "sample-project"
 include("pattern0_intervals")
 include("pattern1_binarysearch")
 include("pattern2_machinecoding")
@@ -25,3 +25,4 @@ include("misc")
 include("machinecoding_foodorderingsystem")
 include("machinecoding_leaderboard")
 include("machinecoding_firstclubmembership")
+include("llm_engineering")
